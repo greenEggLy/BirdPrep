@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+__pycache__/
+.venv/
+.local/
+*.log
+dist/
+outputs/
+
+# Generated courses, downloaded media and private per-trip results
+/public/library.js
+/public/library.new
+/public/media/
+/data/*
+!/data/.gitkeep
+*.spec

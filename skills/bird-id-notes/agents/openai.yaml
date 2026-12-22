@@ -1,0 +1,4 @@
+interface:
+  display_name: "鸟类辨识要点"
+  short_description: "检索并核对公开鸟类资料，提炼可实地观察的中文辨识要点和易混种差异"
+  default_prompt: "请使用 $bird-id-notes 为指定鸟种整理有来源的中文辨识要点。"
